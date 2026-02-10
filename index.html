@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Digital Clock & Countdown Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="top-bar">
+      <h1>Digital Clock & Countdown Timer</h1>
+    </header>
+
+    <section class="card">
+      <h2>Digital Clock</h2>
+      <div id="clock" class="display">00:00:00</div>
+      <div id="date" class="sub-display"></div>
+    </section>
+
+    <section class="card">
+      <h2>Countdown Timer</h2>
+      <div class="inputs">
+        <label>
+          Minutes
+          <input type="number" id="minutes-input" min="0" max="999" value="0">
+        </label>
+        <label>
+          Seconds
+          <input type="number" id="seconds-input" min="0" max="59" value="30">
+        </label>
+      </div>
+
+      <div id="timer-display" class="display">00:30</div>
+
+      <div class="controls">
+        <button id="start-btn">Start</button>
+        <button id="pause-btn" disabled>Pause</button>
+        <button id="reset-btn" disabled>Reset</button>
+      </div>
+
+      <p id="timer-status" class="status"></p>
+    </section>
+  </div>
+
+  <audio id="alarm-sound" src="alarm.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
